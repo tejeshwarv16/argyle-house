@@ -1,6 +1,7 @@
 # This folder also holds an unrelated project, so only the Argyle is listed here
 /*
 !/.gitignore
+!/.gitattributes
 !/README.md
 !/package.json
 !/package-lock.json

@@ -1,0 +1,3 @@
+# The build looks for exact line endings
+* text=auto eol=lf
+*.bin binary
