@@ -1,0 +1,22 @@
+# This folder also holds an unrelated project, so only the Argyle is listed here
+/*
+!/.gitignore
+!/README.md
+!/package.json
+!/package-lock.json
+!/world.html
+!/argyle/
+!/docs/
+
+# Local backups
+/argyle/before-choices/
+/argyle/walkable-version/
+# Made again by the scripts
+/argyle/build/
+/argyle/photos/raw/
+/argyle/bake/**/*.f32
+/argyle/bake/**/*.npy
+/argyle/bake/**/*.exr
+/argyle/bake/**/*.u8
+/argyle/bake/**/scene.json
+__pycache__/

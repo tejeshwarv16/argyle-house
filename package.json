@@ -1,0 +1,14 @@
+{
+  "name": "argyle-house",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python argyle/serve.py",
+    "test": "node argyle/test.mjs desktop gpu \"\" && node argyle/test.mjs phone gpu \"q=low\" && node argyle/test-swap.mjs desktop gpu \"\" && node argyle/test-swap.mjs phone gpu \"q=low\"",
+    "build": "bun argyle/build.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0",
+    "three": "0.170.0"
+  }
+}
