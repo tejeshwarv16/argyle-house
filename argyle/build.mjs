@@ -14,7 +14,7 @@ const head = `<meta name="description" content="Look around a 1922 Sears mail-or
 <link rel="modulepreload" href="${v}/app.js"><script>window.ARGYLE_SITE = { base: '${v}/' }; ${list}</script>`
 let page = html.slice(0, a) + `<script type="module" src="${v}/app.js"></script>\n<noscript>This 3D house needs JavaScript.</noscript>` + html.slice(b + 9)
 page = page.replace(/<script type="importmap">.*?<\/script>\n?/s, '').replace('<script src="argyle/photos/list.js"></script>\n', '').replace('</title>', '</title>\n' + head).replace('url(argyle/exterior.jpg)', `url(${v}/exterior.webp)`)
-page = page.replaceAll('SITE_HOST', process.env.SITE_HOST ?? 'argyle.tejesadhesdesigns.in'); if (/argyle\/(photos|bake|tex|plan)/.test(page)) throw Error('a development path is left in the page')
+page = page.replaceAll('SITE_HOST', process.env.SITE_HOST ?? 'argyle.tejeshwarv.site'); if (/argyle\/(photos|bake|tex|plan)/.test(page)) throw Error('a development path is left in the page')
 writeFileSync(out + 'index.html', page)
 writeFileSync(out + '.htaccess', `Options -Indexes
 DirectoryIndex index.html

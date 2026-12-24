@@ -3,6 +3,8 @@
 **A 1922 mail-order house you can look around in your browser.** It is rebuilt in 3D from one page of a Sears catalogue.
 Click a room, pick a view, drag the clock to any hour, then change the furniture and the wallpaper.
 
+**[Open the house: argyle.tejeshwarv.site](https://argyle.tejeshwarv.site)**
+
 ![Dragging the clock through a day, then swapping the table for a sofa](docs/tour.gif)
 
 - [What you can do](#what-you-can-do)
